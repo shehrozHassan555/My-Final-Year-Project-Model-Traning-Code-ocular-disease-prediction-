@@ -80,7 +80,6 @@ LIME AND SHAPE:
 * Clean and user-friendly interface (Flask-based)
 
 ##  Technologies Used
-
 * Python
 * TensorFlow
 * Keras
@@ -91,14 +90,10 @@ LIME AND SHAPE:
 * Matplotlib
 * HTML / CSS
 * Git & GitHub
-
 ##  Author
-
 **Shehroz Hassan**
 BS Computer Science – Final Year Project
 Lahore Garrison University
-
-GitHub: []
-
+GitHub: [https://github.com/shehrozHassan555]
 ⭐ If you find this project useful, please give it a star on GitHub!
 
